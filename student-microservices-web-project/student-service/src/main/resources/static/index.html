@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student & Course Portal</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <div class="eyebrow">MICROSERVICES DEMO</div>
+      <h1>Student & Course Portal</h1>
+      <p>Manage students and explore available courses.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add a student</h2>
+      <form id="student-form">
+        <label>Student name<input id="name" required placeholder="e.g. Priya"></label>
+        <label>Department<input id="department" required placeholder="e.g. Information Technology"></label>
+        <button type="submit">Add student</button>
+      </form>
+      <p id="student-message" class="message" aria-live="polite"></p>
+    </section>
+
+    <div class="columns">
+      <section class="panel">
+        <div class="section-heading"><h2>Students</h2><button class="secondary" id="refresh-students">Refresh</button></div>
+        <div id="students" class="items">Loading students...</div>
+      </section>
+      <section class="panel">
+        <div class="section-heading"><h2>Courses</h2><button class="secondary" id="refresh-courses">Refresh</button></div>
+        <div id="courses" class="items">Loading courses...</div>
+      </section>
+    </div>
+    <footer>Student Service + Course Service · Spring Boot · Maven</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
